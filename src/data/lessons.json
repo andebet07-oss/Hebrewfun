@@ -1,0 +1,287 @@
+{
+  "categories": [
+    {
+      "id": "health",
+      "he": "בריאות",
+      "am": "ጤና",
+      "phonetic": "Briut",
+      "icon": "🏥",
+      "color": "#D32F2F",
+      "amharicInstruction": "ከታች ያለውን የድምጽ ቁልፍ ይጫኑ",
+      "lessons": [
+        {
+          "id": "health_1",
+          "title_he": "אצל הרופא",
+          "title_am": "ዶክተር ዘንድ",
+          "phrases": [
+            {
+              "id": "h1p1",
+              "he": "אני צריך רופא",
+              "am": "ዶክተር ያስፈልገኛል",
+              "phonetic": "Ani tzarich rofe",
+              "audio_key": "health_need_doctor"
+            },
+            {
+              "id": "h1p2",
+              "he": "כואב לי הראש",
+              "am": "ራሴ ይጎዳኛል",
+              "phonetic": "Ko'ev li harosh",
+              "audio_key": "health_headache"
+            },
+            {
+              "id": "h1p3",
+              "he": "אני לוקח תרופות",
+              "am": "መድሃኒት እወስዳለሁ",
+              "phonetic": "Ani lokeyach trufot",
+              "audio_key": "health_taking_meds"
+            },
+            {
+              "id": "h1p4",
+              "he": "איפה בית החולים?",
+              "am": "ሆስፒታሉ የት ነው?",
+              "phonetic": "Eifo beit hacholim?",
+              "audio_key": "health_hospital_where"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supermarket",
+      "he": "סופר",
+      "am": "ሱቅ",
+      "phonetic": "Suq",
+      "icon": "🛒",
+      "color": "#E65100",
+      "amharicInstruction": "የሚፈልጉትን ቃል ይምረጡ",
+      "lessons": [
+        {
+          "id": "super_1",
+          "title_he": "בסופרמרקט",
+          "title_am": "በሱፐርማርኬት",
+          "phrases": [
+            {
+              "id": "s1p1",
+              "he": "כמה זה עולה?",
+              "am": "ዋጋው ስንት ነው?",
+              "phonetic": "Kama ze ole?",
+              "audio_key": "super_how_much"
+            },
+            {
+              "id": "s1p2",
+              "he": "איפה הקופה?",
+              "am": "ካሽ ቤቱ የት ነው?",
+              "phonetic": "Eifo hakupa?",
+              "audio_key": "super_cashier_where"
+            },
+            {
+              "id": "s1p3",
+              "he": "אני מחפש לחם",
+              "am": "ዳቦ እፈልጋለሁ",
+              "phonetic": "Ani mechapes lechem",
+              "audio_key": "super_find_bread"
+            },
+            {
+              "id": "s1p4",
+              "he": "תודה רבה",
+              "am": "በጣም አመሰግናለሁ",
+              "phonetic": "Toda raba",
+              "audio_key": "super_thank_you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bus",
+      "he": "אוטובוס",
+      "am": "አውቶቡስ",
+      "phonetic": "Awitobusi",
+      "icon": "🚌",
+      "color": "#1565C0",
+      "amharicInstruction": "ቃሉን ካዳመጡ በኋላ ይናገሩ",
+      "lessons": [
+        {
+          "id": "bus_1",
+          "title_he": "באוטובוס",
+          "title_am": "በአውቶቡስ",
+          "phrases": [
+            {
+              "id": "b1p1",
+              "he": "איפה תחנת האוטובוס?",
+              "am": "የአውቶቡስ ጣቢያ የት ነው?",
+              "phonetic": "Eifo tachanat ha'otobus?",
+              "audio_key": "bus_stop_where"
+            },
+            {
+              "id": "b1p2",
+              "he": "אוטובוס מספר כמה?",
+              "am": "ቁጥር ስንት አውቶቡስ?",
+              "phonetic": "Otobus mispar kama?",
+              "audio_key": "bus_which_number"
+            },
+            {
+              "id": "b1p3",
+              "he": "אני יורד בתחנה הבאה",
+              "am": "በሚቀጥለው ጣቢያ እወርዳለሁ",
+              "phonetic": "Ani yored batachana habaa",
+              "audio_key": "bus_next_stop"
+            },
+            {
+              "id": "b1p4",
+              "he": "כרטיס אוטובוס",
+              "am": "የአውቶቡስ ቲኬት",
+              "phonetic": "Kartis otobus",
+              "audio_key": "bus_ticket"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grandkids",
+      "he": "נכדים",
+      "am": "የልጅ ልጆች",
+      "phonetic": "Nekhadim",
+      "icon": "👶",
+      "color": "#AD1457",
+      "amharicInstruction": "ለልጅ ልጆችዎ ይናገሩ",
+      "lessons": [
+        {
+          "id": "grand_1",
+          "title_he": "אהבה ומשחק",
+          "title_am": "ፍቅር እና ጨዋታ",
+          "phrases": [
+            {
+              "id": "g1p1",
+              "he": "אני אוהב אותך",
+              "am": "እወድሃለሁ",
+              "phonetic": "Ani ohev otcha",
+              "audio_key": "grand_i_love_you"
+            },
+            {
+              "id": "g1p2",
+              "he": "אתה נכדי האהוב",
+              "am": "አንተ ውድ ልጅ ልጄ ነህ",
+              "phonetic": "Ata nechdi ha'ahuv",
+              "audio_key": "grand_beloved_grandchild"
+            },
+            {
+              "id": "g1p3",
+              "he": "בוא נשחק יחד",
+              "am": "አብረን እንጫወት",
+              "phonetic": "Bo nisachek yachad",
+              "audio_key": "grand_lets_play"
+            },
+            {
+              "id": "g1p4",
+              "he": "אני גאה בך",
+              "am": "ኩሩ ነኝ ስለ አንተ",
+              "phonetic": "Ani gaeh becha",
+              "audio_key": "grand_proud_of_you"
+            },
+            {
+              "id": "g1p5",
+              "he": "סבתא אוהבת אותך",
+              "am": "አያቴ ትወድሃለህ",
+              "phonetic": "Savta ohevet otcha",
+              "audio_key": "grand_grandma_loves_you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "he": "חירום",
+      "am": "አደጋ",
+      "phonetic": "Adega",
+      "icon": "📞",
+      "color": "#F9A825",
+      "amharicInstruction": "አስፈላጊ በሚሆንበት ጊዜ ይጠቀሙ",
+      "lessons": [
+        {
+          "id": "emerg_1",
+          "title_he": "עזרה דחופה",
+          "title_am": "አስቸኳይ እርዳታ",
+          "phrases": [
+            {
+              "id": "e1p1",
+              "he": "עזרה!",
+              "am": "እርዳታ!",
+              "phonetic": "Ezra!",
+              "audio_key": "emerg_help"
+            },
+            {
+              "id": "e1p2",
+              "he": "התקשרו לפולי-צ'יה",
+              "am": "ፖሊስ ይደውሉ",
+              "phonetic": "Hitkashru lapolicia",
+              "audio_key": "emerg_call_police"
+            },
+            {
+              "id": "e1p3",
+              "he": "אני צריך אמבולנס",
+              "am": "አምቡላንስ ያስፈልገኛል",
+              "phonetic": "Ani tzarich ambulans",
+              "audio_key": "emerg_ambulance"
+            },
+            {
+              "id": "e1p4",
+              "he": "מספר שלי הוא",
+              "am": "ስልክ ቁጥሬ ነው",
+              "phonetic": "Mispar sheli hu",
+              "audio_key": "emerg_my_number"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "he": "משפחה",
+      "am": "ቤተሰብ",
+      "phonetic": "Beteseb",
+      "icon": "❤️",
+      "color": "#2E7D32",
+      "amharicInstruction": "ቤተሰብዎን እንዴት እንደሚናገሩ ይወቁ",
+      "lessons": [
+        {
+          "id": "fam_1",
+          "title_he": "שלום משפחה",
+          "title_am": "ቤተሰብ ሰላምታ",
+          "phrases": [
+            {
+              "id": "f1p1",
+              "he": "שלום משפחה שלי",
+              "am": "ሰላም ቤተሰቤ",
+              "phonetic": "Shalom mishpachti",
+              "audio_key": "fam_hello_family"
+            },
+            {
+              "id": "f1p2",
+              "he": "אני מתגעגע אליכם",
+              "am": "ናፍቆታችሁ ይሰማኛል",
+              "phonetic": "Ani mitga'age'a aleychem",
+              "audio_key": "fam_i_miss_you"
+            },
+            {
+              "id": "f1p3",
+              "he": "ארוחת שישי ביחד",
+              "am": "ዓርብ ምሳ አብረን",
+              "phonetic": "Aruchat shishi beyachad",
+              "audio_key": "fam_friday_dinner"
+            },
+            {
+              "id": "f1p4",
+              "he": "אני שמח לראות אתכם",
+              "am": "ማየቴ ደስ ይለኛል",
+              "phonetic": "Ani sameach lirot etchem",
+              "audio_key": "fam_happy_to_see_you"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
